@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-30T13:48:05.644Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Excluir\" in \"PA-900\"",
+        "target": {
+          "role": "button",
+          "name": "Excluir",
+          "within": "PA-900"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Excluir\"",
+        "target": {
+          "role": "button",
+          "name": "Excluir"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "cadastros-exclusao.e2e.ts::cadastros-exclusao",
+      "targetId": "web",
+      "instructionDigest": "b4a074d86c6c122706469050eaee40fb0eb7d1a71195de0e6cf05f1633ea6a22",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed Excluir on the PA-900 row, confirmed in the \"Excluir produto\" dialog, and the product was deleted: \"Produto excluído\" toast shown and the list now only contains PA-100 (PA-900 no longer listed).",
+    "startPath": "/cadastros/produtos",
+    "endPath": "/cadastros/produtos",
+    "endAnchors": [
+      {
+        "text": "Produto excluído"
+      },
+      {
+        "role": "listitem",
+        "name": "Close toast Produto excluído"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "PA-900"
+      },
+      {
+        "text": "Ibuprofeno 400mg"
+      },
+      {
+        "role": "row",
+        "name": "PA-900 Ibuprofeno 400mg CX Ativo Editar Excluir"
+      },
+      {
+        "role": "cell",
+        "name": "PA-900"
+      },
+      {
+        "role": "cell",
+        "name": "Ibuprofeno 400mg"
+      }
+    ],
+    "endWaitMs": 11198,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

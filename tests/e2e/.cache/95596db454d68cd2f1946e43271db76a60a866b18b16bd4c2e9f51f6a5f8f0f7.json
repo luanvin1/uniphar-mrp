@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-30T13:47:11.904Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Fornecedores\"",
+        "target": {
+          "role": "link",
+          "name": "Fornecedores"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "cadastros-bom-fornecedores.e2e.ts::cadastros-bom-fornecedores",
+      "targetId": "web",
+      "instructionDigest": "99a3e11831eacf7763b1aa4f32b1e470fc693f763e335b401c1ab07359bb899f",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Opened the Cadastros menu and pressed Fornecedores; the app navigated to /cadastros/fornecedores showing the \"Fornecedores\" heading, \"Parceiros de fornecimento de insumos.\", a search box, \"0 fornecedores\" and \"Novo fornecedor\" buttons. No further action taken.",
+    "startPath": "/cadastros/estruturas-bom",
+    "endPath": "/cadastros/fornecedores",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Fornecedores"
+      },
+      {
+        "text": "Parceiros de fornecimento de insumos."
+      },
+      {
+        "role": "button",
+        "name": "Novo fornecedor"
+      },
+      {
+        "role": "searchbox",
+        "name": "Buscar por razão social ou CNPJ",
+        "placeholder": "Buscar por razão social ou CNPJ"
+      },
+      {
+        "text": "0 fornecedores"
+      },
+      {
+        "role": "heading",
+        "name": "Nenhum fornecedor cadastrado"
+      },
+      {
+        "text": "Cadastre o primeiro fornecedor para começar."
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Estruturas BOM"
+      },
+      {
+        "text": "Composição de insumos por produto."
+      },
+      {
+        "role": "button",
+        "name": "Nova estrutura"
+      },
+      {
+        "role": "columnheader",
+        "name": "Produto"
+      },
+      {
+        "role": "columnheader",
+        "name": "Componentes"
+      },
+      {
+        "role": "columnheader",
+        "name": "Ações"
+      },
+      {
+        "text": "PA-100"
+      },
+      {
+        "text": "Paracetamol 500mg"
+      }
+    ],
+    "endWaitMs": 10868,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

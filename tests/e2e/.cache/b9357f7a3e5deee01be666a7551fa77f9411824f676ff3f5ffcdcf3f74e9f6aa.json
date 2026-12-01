@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-30T13:47:11.906Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Insumos Vale Ltda\" into textbox \"Razão social *\" in \"Novo fornecedor\"",
+        "target": {
+          "role": "textbox",
+          "name": "Razão social *",
+          "within": "Novo fornecedor"
+        },
+        "value": "Insumos Vale Ltda"
+      },
+      {
+        "name": "type",
+        "summary": "type \"12.345.678/0001-90\" into textbox \"CNPJ *\" in \"Novo fornecedor\"",
+        "target": {
+          "role": "textbox",
+          "name": "CNPJ *",
+          "placeholder": "00.000.000/0000-00",
+          "within": "Novo fornecedor"
+        },
+        "value": "12.345.678/0001-90"
+      },
+      {
+        "name": "type",
+        "summary": "type \"compras@vale.com.br\" into textbox \"Contato *\" in \"Novo fornecedor\"",
+        "target": {
+          "role": "textbox",
+          "name": "Contato *",
+          "placeholder": "E-mail ou telefone",
+          "within": "Novo fornecedor"
+        },
+        "value": "compras@vale.com.br"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Salvar\" in \"Novo fornecedor\"",
+        "target": {
+          "role": "button",
+          "name": "Salvar",
+          "within": "Novo fornecedor"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "cadastros-bom-fornecedores.e2e.ts::cadastros-bom-fornecedores",
+      "targetId": "web",
+      "instructionDigest": "4ef93878ad237e4597baefb676b7936619842e55faf0c883196a96fc58a38ba1",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Filled Razão social \"Insumos Vale Ltda\", CNPJ \"12.345.678/0001-90\" and Contato \"compras@vale.com.br\" in the Novo fornecedor dialog and pressed Salvar. The dialog closed with toast \"Fornecedor criado\" and the list now shows 1 fornecedor: Insumos Vale Ltda / 12.345.678/0001-90 / compras@vale.com.br.",
+    "startPath": "/cadastros/fornecedores",
+    "endPath": "/cadastros/fornecedores",
+    "endAnchors": [
+      {
+        "text": "U"
+      },
+      {
+        "text": "UNIPHAR MRP"
+      },
+      {
+        "text": "Gestão industrial"
+      },
+      {
+        "text": "Dashboard"
+      },
+      {
+        "text": "Vendas"
+      },
+      {
+        "text": "Planejamento (PMP)"
+      },
+      {
+        "text": "Produção"
+      },
+      {
+        "text": "Cadastros"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Novo fornecedor"
+      },
+      {
+        "text": "Registre um novo parceiro de fornecimento de insumos."
+      },
+      {
+        "text": "*"
+      },
+      {
+        "role": "textbox",
+        "name": "Razão social *"
+      },
+      {
+        "role": "textbox",
+        "name": "CNPJ *",
+        "placeholder": "00.000.000/0000-00"
+      },
+      {
+        "role": "textbox",
+        "name": "Contato *",
+        "placeholder": "E-mail ou telefone"
+      },
+      {
+        "role": "button",
+        "name": "Cancelar"
+      },
+      {
+        "role": "button",
+        "name": "Salvar"
+      }
+    ],
+    "endWaitMs": 11249,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

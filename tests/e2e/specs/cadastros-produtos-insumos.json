@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "cadastros-produtos-insumos",
+    "kind": "interactive",
+    "goal": "Criar um produto e um insumo nos Cadastros e confirmar que persistem após recarregar",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1,
+      5
+    ],
+    "steps": [
+      "Sign in",
+      "Open the Cadastros menu and press Produtos",
+      "Press Novo produto",
+      "Create a product with código PA-100, descrição Paracetamol 500mg, unidade CX and press Salvar",
+      "Press Novo insumo",
+      "Create an insumo with código MP-200, descrição Lactose monoidratada, unidade KG, estoque mínimo 50 and press Salvar",
+      "Reload the page",
+      "Open the Cadastros menu and press Produtos",
+      "Open the Cadastros menu and press Insumos"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "UNIPHAR MRP"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Produtos"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Código"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "PA-100"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Paracetamol 500mg"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Estoque mínimo"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "MP-200"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "Lactose monoidratada"
+      },
+      {
+        "afterStep": 6,
+        "expectText": "UNIPHAR MRP"
+      },
+      {
+        "afterStep": 7,
+        "expectText": "PA-100"
+      },
+      {
+        "afterStep": 8,
+        "expectText": "MP-200"
+      }
+    ]
+  }
+}

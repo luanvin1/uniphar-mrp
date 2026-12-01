@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-30T13:47:41.064Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"LP-01\" into textbox \"Código *\" in \"Nova linha\"",
+        "target": {
+          "role": "textbox",
+          "name": "Código *",
+          "placeholder": "Ex.: L-01",
+          "within": "Nova linha"
+        },
+        "value": "LP-01"
+      },
+      {
+        "name": "type",
+        "summary": "type \"Linha de encapsulamento\" into textbox \"Descrição *\" in \"Nova linha\"",
+        "target": {
+          "role": "textbox",
+          "name": "Descrição *",
+          "placeholder": "Ex.: Linha de envase líquido",
+          "within": "Nova linha"
+        },
+        "value": "Linha de encapsulamento"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Salvar\" in \"Nova linha\"",
+        "target": {
+          "role": "button",
+          "name": "Salvar",
+          "within": "Nova linha"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "cadastros-linhas-calendarios.e2e.ts::cadastros-linhas-calendarios",
+      "targetId": "web",
+      "instructionDigest": "40f3e41d008e9e4e48e43e9165ae9e115dbc0b62afce8ae608ada77b2a39c124",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Filled Código \"LP-01\" and Descrição \"Linha de encapsulamento\" in the Nova linha dialog and pressed Salvar. The dialog closed, a \"Linha criada\" toast appeared, and the table now lists the row LP-01 / Linha de encapsulamento.",
+    "startPath": "/cadastros/linhas-producao",
+    "endPath": "/cadastros/linhas-producao",
+    "endAnchors": [
+      {
+        "text": "U"
+      },
+      {
+        "text": "UNIPHAR MRP"
+      },
+      {
+        "text": "Gestão industrial"
+      },
+      {
+        "text": "Dashboard"
+      },
+      {
+        "text": "Vendas"
+      },
+      {
+        "text": "Planejamento (PMP)"
+      },
+      {
+        "text": "Produção"
+      },
+      {
+        "text": "Cadastros"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Nova linha"
+      },
+      {
+        "text": "Informe o código e a descrição da linha de produção."
+      },
+      {
+        "text": "*"
+      },
+      {
+        "role": "textbox",
+        "name": "Código *",
+        "placeholder": "Ex.: L-01"
+      },
+      {
+        "role": "textbox",
+        "name": "Descrição *",
+        "placeholder": "Ex.: Linha de envase líquido"
+      },
+      {
+        "role": "button",
+        "name": "Cancelar"
+      },
+      {
+        "role": "button",
+        "name": "Salvar"
+      },
+      {
+        "text": "Close"
+      }
+    ],
+    "endWaitMs": 11181,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "cadastros-exclusao",
+    "kind": "interactive",
+    "goal": "Excluir um produto e verificar o estado vazio da lista",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "acceptanceCriteriaIndexes": [
+      0
+    ],
+    "steps": [
+      "Sign in",
+      "Open the Cadastros menu and press Produtos",
+      "Press Novo produto",
+      "Create a product with código PA-900, descrição Ibuprofeno 400mg, unidade CX and press Salvar",
+      "Delete PA-900 and confirm"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "UNIPHAR MRP"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Produtos"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Código"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "PA-900"
+      },
+      {
+        "afterStep": 4,
+        "expectNoText": "PA-900"
+      }
+    ]
+  }
+}

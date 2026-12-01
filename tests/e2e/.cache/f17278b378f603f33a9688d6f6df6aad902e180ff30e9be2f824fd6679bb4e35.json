@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-30T13:47:11.903Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap combobox \"Produto\" in \"Nova estrutura BOM\"",
+        "target": {
+          "role": "combobox",
+          "name": "Produto",
+          "within": "Nova estrutura BOM"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap option \"PA-100 — Paracetamol 500mg\"",
+        "target": {
+          "role": "option",
+          "name": "PA-100 — Paracetamol 500mg"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap combobox \"Insumo\" in \"Nova estrutura BOM\"",
+        "target": {
+          "role": "combobox",
+          "name": "Insumo",
+          "within": "Nova estrutura BOM"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap option \"MP-200 — Lactose monoidratada\"",
+        "target": {
+          "role": "option",
+          "name": "MP-200 — Lactose monoidratada"
+        }
+      },
+      {
+        "name": "type",
+        "summary": "type \"3\" into spinbutton \"Quantidade\" in \"Nova estrutura BOM\"",
+        "target": {
+          "role": "spinbutton",
+          "name": "Quantidade",
+          "within": "Nova estrutura BOM"
+        },
+        "value": "3"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Salvar estrutura\" in \"Nova estrutura BOM\"",
+        "target": {
+          "role": "button",
+          "name": "Salvar estrutura",
+          "within": "Nova estrutura BOM"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "cadastros-bom-fornecedores.e2e.ts::cadastros-bom-fornecedores",
+      "targetId": "web",
+      "instructionDigest": "5f87c70d2f41091f205157676ee67d5e7933de13b11569cdba66d01c9f3bba3a",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Created a BOM: selected Produto \"PA-100 — Paracetamol 500mg\", Insumo \"MP-200 — Lactose monoidratada\", set Quantidade to 3, and pressed \"Salvar estrutura\". The dialog closed with toasts \"Estrutura salva\" and the list now shows a PA-100 row with 1 component.",
+    "startPath": "/cadastros/estruturas-bom",
+    "endPath": "/cadastros/estruturas-bom",
+    "endAnchors": [
+      {
+        "text": "U"
+      },
+      {
+        "text": "UNIPHAR MRP"
+      },
+      {
+        "text": "Gestão industrial"
+      },
+      {
+        "text": "Dashboard"
+      },
+      {
+        "text": "Vendas"
+      },
+      {
+        "text": "Planejamento (PMP)"
+      },
+      {
+        "text": "Produção"
+      },
+      {
+        "text": "Cadastros"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Nova estrutura BOM"
+      },
+      {
+        "text": "Selecione o produto e defina os insumos e quantidades que compõem sua estrutura."
+      },
+      {
+        "text": "Produto"
+      },
+      {
+        "text": "Selecione um produto"
+      },
+      {
+        "text": "Componentes"
+      },
+      {
+        "role": "button",
+        "name": "Adicionar insumo"
+      },
+      {
+        "text": "Insumo"
+      },
+      {
+        "text": "Selecione um insumo"
+      }
+    ],
+    "endWaitMs": 11288,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

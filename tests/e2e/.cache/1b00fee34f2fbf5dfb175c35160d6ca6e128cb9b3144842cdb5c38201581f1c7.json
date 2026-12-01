@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-30T13:47:11.900Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Cadastros\"",
+        "target": {
+          "role": "button",
+          "name": "Cadastros"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Cadastros\"",
+        "target": {
+          "role": "button",
+          "name": "Cadastros"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap link \"Estruturas BOM\" (1 of 2)",
+        "target": {
+          "role": "link",
+          "name": "Estruturas BOM",
+          "position": {
+            "index": 0,
+            "of": 2
+          }
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "cadastros-bom-fornecedores.e2e.ts::cadastros-bom-fornecedores",
+      "targetId": "web",
+      "instructionDigest": "3e992ead7435399745b1ab7a7aa3b4b7bf612ee4ac2ad06657281b2996d45ee7",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Opened the Cadastros menu and pressed Estruturas BOM; the app navigated to /cadastros/estruturas-bom showing the \"Estruturas BOM\" heading, \"Composição de insumos por produto.\" and a \"Nova estrutura\" button.",
+    "startPath": "/",
+    "endPath": "/cadastros/estruturas-bom",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Estruturas BOM"
+      },
+      {
+        "text": "Composição de insumos por produto."
+      },
+      {
+        "role": "button",
+        "name": "Nova estrutura"
+      },
+      {
+        "role": "heading",
+        "name": "Nenhuma estrutura cadastrada"
+      },
+      {
+        "text": "Monte a estrutura de um produto a partir dos insumos cadastrados."
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Visão geral"
+      },
+      {
+        "role": "heading",
+        "name": "Dashboard"
+      },
+      {
+        "text": "Painel de indicadores do UNIPHAR MRP. Os módulos operacionais serão habilitados nas próximas entregas."
+      },
+      {
+        "text": "Acesso rápido · Cadastros mestres"
+      },
+      {
+        "role": "heading",
+        "name": "Indicadores em preparação"
+      },
+      {
+        "text": "Cards de indicadores, gráficos e alertas de MRP serão exibidos aqui quando os módulos de Vendas, Suprimentos e Produção estiverem disponíveis."
+      }
+    ],
+    "endWaitMs": 10713,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

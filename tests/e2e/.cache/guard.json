@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "flows": {
+    "cadastros-bom-fornecedores": {
+      "plan": [
+        "322d00100123adce",
+        "4e5ec478a850d0c4",
+        "5dc6fb0580f779cb",
+        "99d744cacad48748",
+        "b6f861fa0756952b",
+        "b74c3d398430c9d2",
+        "c055b34e7fffb311",
+        "f345b64772c330a5"
+      ],
+      "last": "passed"
+    },
+    "cadastros-exclusao": {
+      "plan": [
+        "5dc6fb0580f779cb",
+        "99d744cacad48748",
+        "b6f861fa0756952b",
+        "b74c3d398430c9d2",
+        "b77c1769d78e09bb",
+        "c055b34e7fffb311",
+        "f345b64772c330a5"
+      ],
+      "last": "passed"
+    },
+    "cadastros-linhas-calendarios": {
+      "plan": [
+        "5dc6fb0580f779cb",
+        "99d744cacad48748",
+        "b6f861fa0756952b",
+        "b74c3d398430c9d2",
+        "c055b34e7fffb311",
+        "eff6729a08e1fb78",
+        "f345b64772c330a5"
+      ],
+      "last": "passed"
+    },
+    "cadastros-produtos-insumos": {
+      "plan": [
+        "5dc6fb0580f779cb",
+        "6f036fe4bc34a9bf",
+        "97bdb66e03c057ec",
+        "99d744cacad48748",
+        "b6f861fa0756952b",
+        "b74c3d398430c9d2",
+        "b77c1769d78e09bb",
+        "c055b34e7fffb311",
+        "f345b64772c330a5"
+      ],
+      "last": "passed"
+    }
+  },
+  "order": [
+    "cadastros-produtos-insumos",
+    "cadastros-bom-fornecedores",
+    "cadastros-linhas-calendarios",
+    "cadastros-exclusao"
+  ]
+}

@@ -1,0 +1,261 @@
+type Value = 
+ variant {
+   "bool": bool;
+   float: float64;
+   "int": int;
+   "nat": nat;
+   "null";
+   "text": text;
+ };
+type UserRole = 
+ variant {
+   admin;
+   guest;
+   user;
+ };
+type Timestamp = int;
+type Result__1 = 
+ record {
+   hasMore: bool;
+   rows: vec vec Cell;
+ };
+type Result_7 = 
+ variant {
+   err: Error;
+   ok;
+ };
+type Result_6 = 
+ variant {
+   err: text;
+   ok;
+ };
+type Result_5 = 
+ variant {
+   err: text;
+   ok: EstruturaBom;
+ };
+type Result_4 = 
+ variant {
+   err: text;
+   ok: Calendario;
+ };
+type Result_3 = 
+ variant {
+   err: text;
+   ok: Fornecedor;
+ };
+type Result_2 = 
+ variant {
+   err: text;
+   ok: Insumo;
+ };
+type Result_1 = 
+ variant {
+   err: text;
+   ok: LinhaProducao;
+ };
+type Result = 
+ variant {
+   err: text;
+   ok: Produto;
+ };
+type ProdutoStatus = 
+ variant {
+   ativo;
+   inativo;
+ };
+type ProdutoInput = 
+ record {
+   codigo: text;
+   descricao: text;
+   status: ProdutoStatus;
+   unidade: text;
+ };
+type Produto = 
+ record {
+   codigo: text;
+   createdAt: Timestamp;
+   descricao: text;
+   id: Id;
+   status: ProdutoStatus;
+   unidade: text;
+   updatedAt: Timestamp;
+ };
+type LinhaProducaoInput = 
+ record {
+   codigo: text;
+   descricao: text;
+ };
+type LinhaProducao = 
+ record {
+   codigo: text;
+   createdAt: Timestamp;
+   descricao: text;
+   id: Id;
+   updatedAt: Timestamp;
+ };
+type InsumoInput = 
+ record {
+   codigo: text;
+   descricao: text;
+   estoqueMinimo: nat;
+   unidade: text;
+ };
+type Insumo = 
+ record {
+   codigo: text;
+   createdAt: Timestamp;
+   descricao: text;
+   estoqueMinimo: nat;
+   id: Id;
+   unidade: text;
+   updatedAt: Timestamp;
+ };
+type Id = nat;
+type FornecedorInput = 
+ record {
+   cnpj: text;
+   contato: text;
+   razaoSocial: text;
+ };
+type Fornecedor = 
+ record {
+   cnpj: text;
+   contato: text;
+   createdAt: Timestamp;
+   id: Id;
+   razaoSocial: text;
+   updatedAt: Timestamp;
+ };
+type EstruturaBom = 
+ record {
+   componentes: vec BomComponente;
+   createdAt: Timestamp;
+   id: Id;
+   produtoId: Id;
+   updatedAt: Timestamp;
+ };
+type Error = 
+ variant {
+   AmbiguousAttribute: record {
+                         field: text;
+                         sources: vec text;
+                       };
+   FrontendOriginMismatch: record {
+                             expected: vec text;
+                             got: text;
+                           };
+   FrontendOriginsNotConfigured;
+   MalformedCandid;
+   MissingField: text;
+   MixedSsoSources: record {
+                      otherKeys: vec text;
+                      ssoKeys: vec text;
+                    };
+   NoAttributes;
+   Stale: record {ageNs: nat;};
+   UnknownNonce;
+   UntrustedSsoSource: record {domain: text;};
+ };
+type Cell = 
+ record {
+   name: text;
+   value: Value;
+ };
+type CalendarioInput = 
+ record {
+   diasUteis: nat;
+   horasPorDia: nat;
+   nome: text;
+ };
+type Calendario = 
+ record {
+   createdAt: Timestamp;
+   diasUteis: nat;
+   horasPorDia: nat;
+   id: Id;
+   nome: text;
+   updatedAt: Timestamp;
+ };
+type BomComponente = 
+ record {
+   insumoId: Id;
+   quantidade: nat;
+ };
+type AppRole = 
+ variant {
+   admin;
+   user;
+ };
+type AccessStatus = 
+ variant {
+   approved;
+   pending;
+   rejected;
+ };
+type AccessRecord = 
+ record {
+   approvedAt: opt Timestamp;
+   createdAt: Timestamp;
+   department: text;
+   displayName: opt text;
+   "principal": principal;
+   role: AppRole;
+   status: AccessStatus;
+ };
+type AccessInfo = 
+ record {
+   approvedAt: opt Timestamp;
+   createdAt: Timestamp;
+   department: text;
+   displayName: opt text;
+   "principal": principal;
+   role: AppRole;
+   status: AccessStatus;
+ };
+service : {
+  _initialize_access_control: () -> ();
+  _internet_identity_sign_in_finish: () -> (Result_7);
+  _internet_identity_sign_in_start: () -> (blob);
+  /// Admin only: approve a principal with a department.
+  approveAccess: (target: principal, department: text) -> ();
+  assignCallerUserRole: (user: principal, role: UserRole) -> ();
+  createCalendario: (input: CalendarioInput) -> (Result_4);
+  createFornecedor: (input: FornecedorInput) -> (Result_3);
+  createInsumo: (input: InsumoInput) -> (Result_2);
+  createLinha: (input: LinhaProducaoInput) -> (Result_1);
+  createProduto: (input: ProdutoInput) -> (Result);
+  deleteBom: (produtoId: Id) -> (Result_6);
+  deleteCalendario: (id: Id) -> (Result_6);
+  deleteFornecedor: (id: Id) -> (Result_6);
+  deleteInsumo: (id: Id) -> (Result_6);
+  deleteLinha: (id: Id) -> (Result_6);
+  deleteProduto: (id: Id) -> (Result_6);
+  execute: (qJson: text) -> (Result__1) query;
+  getApiDoc: () -> (text) query;
+  getBom: (produtoId: Id) -> (opt EstruturaBom) query;
+  getCallerUserRole: () -> (UserRole) query;
+  /// Returns the caller's access info, creating a pending record on first call.
+  /// The first caller becomes admin, auto-approved.
+  getMyAccess: () -> (AccessInfo);
+  isCallerAdmin: () -> (bool) query;
+  /// Admin only: every access record, newest first.
+  listAccessRequests: () -> (vec AccessRecord) query;
+  listBoms: () -> (vec EstruturaBom) query;
+  listCalendarios: () -> (vec Calendario) query;
+  /// The fixed department list.
+  listDepartments: () -> (vec text) query;
+  listFornecedores: () -> (vec Fornecedor) query;
+  listInsumos: () -> (vec Insumo) query;
+  listLinhas: () -> (vec LinhaProducao) query;
+  listProdutos: () -> (vec Produto) query;
+  /// Admin only: reject a principal.
+  rejectAccess: (target: principal) -> ();
+  saveBom: (produtoId: Id, componentes: vec BomComponente) -> (Result_5);
+  schema: () -> (text) query;
+  updateCalendario: (id: Id, input: CalendarioInput) -> (Result_4);
+  updateFornecedor: (id: Id, input: FornecedorInput) -> (Result_3);
+  updateInsumo: (id: Id, input: InsumoInput) -> (Result_2);
+  updateLinha: (id: Id, input: LinhaProducaoInput) -> (Result_1);
+  updateProduto: (id: Id, input: ProdutoInput) -> (Result);
+}

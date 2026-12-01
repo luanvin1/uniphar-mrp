@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-30T13:46:43.592Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"PA-100\" into textbox \"Código *\" in \"Novo produto\"",
+        "target": {
+          "role": "textbox",
+          "name": "Código *",
+          "placeholder": "Ex.: PA-001",
+          "within": "Novo produto"
+        },
+        "value": "PA-100"
+      },
+      {
+        "name": "type",
+        "summary": "type \"Paracetamol 500mg\" into textbox \"Descrição *\" in \"Novo produto\"",
+        "target": {
+          "role": "textbox",
+          "name": "Descrição *",
+          "placeholder": "Ex.: Dipirona 500mg comprimido",
+          "within": "Novo produto"
+        },
+        "value": "Paracetamol 500mg"
+      },
+      {
+        "name": "tap",
+        "summary": "tap combobox \"Unidade\" in \"Novo produto\"",
+        "target": {
+          "role": "combobox",
+          "name": "Unidade",
+          "within": "Novo produto"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap option \"CX\"",
+        "target": {
+          "role": "option",
+          "name": "CX"
+        }
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Salvar\" in \"Novo produto\"",
+        "target": {
+          "role": "button",
+          "name": "Salvar",
+          "within": "Novo produto"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "cadastros-produtos-insumos.e2e.ts::cadastros-produtos-insumos",
+      "targetId": "web",
+      "instructionDigest": "211b033390776a26ece5cde769cf79832e92a82f1e6b9414aca61fe6c72abc02",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Filled Código PA-100, Descrição \"Paracetamol 500mg\", selected Unidade CX from the dropdown, and pressed Salvar. The dialog closed and a \"Produto criado\" toast appeared.",
+    "startPath": "/cadastros/produtos",
+    "endPath": "/cadastros/produtos",
+    "endAnchors": [
+      {
+        "text": "U"
+      },
+      {
+        "text": "UNIPHAR MRP"
+      },
+      {
+        "text": "Gestão industrial"
+      },
+      {
+        "text": "Dashboard"
+      },
+      {
+        "text": "Vendas"
+      },
+      {
+        "text": "Planejamento (PMP)"
+      },
+      {
+        "text": "Produção"
+      },
+      {
+        "text": "Cadastros"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Novo produto"
+      },
+      {
+        "text": "Informe os dados do produto acabado ou item de venda."
+      },
+      {
+        "text": "*"
+      },
+      {
+        "role": "textbox",
+        "name": "Código *",
+        "placeholder": "Ex.: PA-001"
+      },
+      {
+        "text": "Unidade"
+      },
+      {
+        "text": "UN"
+      },
+      {
+        "role": "textbox",
+        "name": "Descrição *",
+        "placeholder": "Ex.: Dipirona 500mg comprimido"
+      },
+      {
+        "text": "Status"
+      }
+    ],
+    "endWaitMs": 10859,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

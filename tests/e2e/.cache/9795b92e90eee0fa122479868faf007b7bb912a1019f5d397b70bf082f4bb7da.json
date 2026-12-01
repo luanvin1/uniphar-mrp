@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-30T13:46:43.590Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap link \"Produtos\" (1 of 2)",
+        "target": {
+          "role": "link",
+          "name": "Produtos",
+          "position": {
+            "index": 0,
+            "of": 2
+          }
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "cadastros-produtos-insumos.e2e.ts::cadastros-produtos-insumos",
+      "targetId": "web",
+      "instructionDigest": "3e880418662ada4393e787b682ddd9bfbcc271aca85f4fe341762922376e13ca",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Opened the Cadastros menu (already expanded) and pressed Produtos; the app navigated to /cadastros/produtos showing the Produtos page with \"Novo produto\" buttons and \"Nenhum produto cadastrado\".",
+    "startPath": "/",
+    "endPath": "/cadastros/produtos",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Produtos"
+      },
+      {
+        "text": "Cadastro de produtos acabados e itens de venda."
+      },
+      {
+        "role": "button",
+        "name": "Novo produto"
+      },
+      {
+        "role": "textbox",
+        "name": "Buscar por código ou descrição",
+        "placeholder": "Buscar por código ou descrição"
+      },
+      {
+        "text": "Todos"
+      },
+      {
+        "role": "heading",
+        "name": "Nenhum produto cadastrado"
+      },
+      {
+        "text": "Cadastre o primeiro produto para começar."
+      },
+      {
+        "role": "combobox",
+        "name": "Filtrar por status"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Visão geral"
+      },
+      {
+        "role": "heading",
+        "name": "Dashboard"
+      },
+      {
+        "text": "Painel de indicadores do UNIPHAR MRP. Os módulos operacionais serão habilitados nas próximas entregas."
+      },
+      {
+        "text": "Acesso rápido · Cadastros mestres"
+      },
+      {
+        "role": "heading",
+        "name": "Indicadores em preparação"
+      },
+      {
+        "text": "Cards de indicadores, gráficos e alertas de MRP serão exibidos aqui quando os módulos de Vendas, Suprimentos e Produção estiverem disponíveis."
+      }
+    ],
+    "endWaitMs": 10978,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

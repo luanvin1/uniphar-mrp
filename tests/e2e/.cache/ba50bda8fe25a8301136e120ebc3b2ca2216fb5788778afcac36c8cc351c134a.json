@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-30T13:47:41.068Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Calendário padrão\" into textbox \"Nome *\" in \"Novo calendário\"",
+        "target": {
+          "role": "textbox",
+          "name": "Nome *",
+          "placeholder": "Ex.: Jornada administrativa",
+          "within": "Novo calendário"
+        },
+        "value": "Calendário padrão"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Salvar\" in \"Novo calendário\"",
+        "target": {
+          "role": "button",
+          "name": "Salvar",
+          "within": "Novo calendário"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "cadastros-linhas-calendarios.e2e.ts::cadastros-linhas-calendarios",
+      "targetId": "web",
+      "instructionDigest": "9d8b4b94e9983ad56f977f4fe7cfd8a2d3597aea0f112af22c15dadb417c9d20",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Filled Nome \"Calendário padrão\" (Dias úteis 5, Horas por dia 8 already set) and pressed Salvar. Dialog closed, \"Calendário criado\" toast appeared, and the table now lists Calendário padrão / 5 / 8 h.",
+    "startPath": "/cadastros/calendarios",
+    "endPath": "/cadastros/calendarios",
+    "endAnchors": [
+      {
+        "text": "U"
+      },
+      {
+        "text": "UNIPHAR MRP"
+      },
+      {
+        "text": "Gestão industrial"
+      },
+      {
+        "text": "Dashboard"
+      },
+      {
+        "text": "Vendas"
+      },
+      {
+        "text": "Planejamento (PMP)"
+      },
+      {
+        "text": "Produção"
+      },
+      {
+        "text": "Cadastros"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Linha criada"
+      },
+      {
+        "role": "heading",
+        "name": "Novo calendário"
+      },
+      {
+        "text": "Defina a jornada de trabalho usada no planejamento."
+      },
+      {
+        "text": "*"
+      },
+      {
+        "role": "textbox",
+        "name": "Nome *",
+        "placeholder": "Ex.: Jornada administrativa"
+      },
+      {
+        "text": "Dias úteis"
+      },
+      {
+        "role": "spinbutton",
+        "name": "Dias úteis",
+        "value": "5"
+      },
+      {
+        "text": "Horas por dia"
+      }
+    ],
+    "endWaitMs": 11201,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

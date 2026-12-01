@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "flows": {
+    "cadastros-bom-fornecedores": {
+      "flowId": "cadastros-bom-fornecedores",
+      "specDigest": "54904494c8b67d025b8ee0519fe25609ab70eff9d040bc96b93176309ec79662",
+      "status": "recorded",
+      "recordedAt": "2026-11-30T13:48:05.771Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "04725f1dd189469de3e87cb6cee0f556c234610d706e21af86bf143419d2c3c7.json",
+        "1b00fee34f2fbf5dfb175c35160d6ca6e128cb9b3144842cdb5c38201581f1c7.json",
+        "e11d0779a46d9a3a9d04e3959f234b26c9fc722e847d9c6c8a41fcf4fc680ccc.json",
+        "f17278b378f603f33a9688d6f6df6aad902e180ff30e9be2f824fd6679bb4e35.json",
+        "95596db454d68cd2f1946e43271db76a60a866b18b16bd4c2e9f51f6a5f8f0f7.json",
+        "6c9bbad5f20b45e8f7fe881f341875b07475e25830e3777bdbb5bdf10992bbd2.json",
+        "b9357f7a3e5deee01be666a7551fa77f9411824f676ff3f5ffcdcf3f74e9f6aa.json"
+      ],
+      "noChangeSteps": [
+        8
+      ],
+      "ranAfter": [
+        "cadastros-produtos-insumos"
+      ],
+      "ranWith": [
+        "cadastros-produtos-insumos"
+      ]
+    },
+    "cadastros-exclusao": {
+      "flowId": "cadastros-exclusao",
+      "specDigest": "51e5ab3ed415a08eeba4ee74fc4cdd00df1b7dda70cfe409cd7204ea5ff1e7c6",
+      "status": "recorded",
+      "recordedAt": "2026-11-30T13:48:05.773Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "cd7c352e51988dcd7c8677b874095d8c22ade90102f1c95e57a7623f1b7c1684.json",
+        "bfc16046d68c20e7e828bb71ea117de829a5bd08b0c31efa07ea23bc2d15b59d.json",
+        "9daa47974c66895c2c6690dedbf925b4f1befa06589ed51f162740e38251a60e.json",
+        "303b1a4f5779d795ae0cd91054d300fc1285259bd99e32cfaf16396f66878b0d.json",
+        "8c3715fdb871f53e68ef9b1304a279e1075b8731bcc2f649d19410982947d2b1.json"
+      ],
+      "ranAfter": [
+        "cadastros-bom-fornecedores",
+        "cadastros-linhas-calendarios",
+        "cadastros-produtos-insumos"
+      ],
+      "ranWith": [
+        "cadastros-bom-fornecedores",
+        "cadastros-linhas-calendarios",
+        "cadastros-produtos-insumos"
+      ]
+    },
+    "cadastros-linhas-calendarios": {
+      "flowId": "cadastros-linhas-calendarios",
+      "specDigest": "1e22eb94de98255abcad51623506aaff8555661db3b0396ae256bd77bcf178d1",
+      "status": "recorded",
+      "recordedAt": "2026-11-30T13:48:05.772Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "ef4cfd3bf04c548a3b996c22365309ea871b1dff35f09fc476e29266bbd0f2cd.json",
+        "642559a17a2fa19d714f7e74b45770764e75547d29e3ca55c9bd0185798785a9.json",
+        "e35bbee6f7f579f03daec86fc3553edf858de35d2b36e2547ccbf91dcae53ff6.json",
+        "58848d389277ad39347272ae7e2e6a0943fa6ef1d8f957d618dc23a578e5290c.json",
+        "9c6c29d1772f038ac742a66e5c45aeb141090e30cac8f3698ae9cf3cfa7d6cd0.json",
+        "6dbe9c69e5d0278399692e11373e9a9a4eaa17f32504ba6c2e7c0d2e6d050a56.json",
+        "ba50bda8fe25a8301136e120ebc3b2ca2216fb5788778afcac36c8cc351c134a.json"
+      ],
+      "noChangeSteps": [
+        8
+      ],
+      "ranAfter": [
+        "cadastros-bom-fornecedores",
+        "cadastros-produtos-insumos"
+      ],
+      "ranWith": [
+        "cadastros-bom-fornecedores",
+        "cadastros-produtos-insumos"
+      ]
+    },
+    "cadastros-produtos-insumos": {
+      "flowId": "cadastros-produtos-insumos",
+      "specDigest": "75e440abe7c0a14adacb634e7c413246ae0c00c4d2609c4c0f7daf8968c0aa80",
+      "status": "recorded",
+      "recordedAt": "2026-11-30T13:48:05.770Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "1cdd62768b66a67ee65a4ece83d4220befa39879dc5a262edd3d760edf582b05.json",
+        "9795b92e90eee0fa122479868faf007b7bb912a1019f5d397b70bf082f4bb7da.json",
+        "9de126cccbe370672b01460eb4fa43fcf8deef39c6f36f4085ed3e810bcbf268.json",
+        "98f72973b25d28936751491da69a3c809b7c4923088a0a666635d5714eadd95b.json",
+        "1afe2b699b98c2a3570cdb6c4ac7725328b6a5550bef0a1e82646f9c33cc3af2.json",
+        "6c8832a7a9f9c632908bb60b8fb543602ac3b745db1cc3d6d6d3858e5369b87a.json",
+        "a4b40bcc88c18cf2e0611500f14c248f2f027ac9ee5ce2a558991cf9ee55e3e3.json",
+        "9b92c9e5fe673300b44cb835fcd3455df5259ef4743f89edbb76dacd5ecc4a71.json"
+      ],
+      "ranAfter": [],
+      "ranWith": []
+    }
+  }
+}

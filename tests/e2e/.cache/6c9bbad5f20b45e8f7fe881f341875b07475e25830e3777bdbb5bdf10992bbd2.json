@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-30T13:47:11.905Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Novo fornecedor\" (1 of 2)",
+        "target": {
+          "role": "button",
+          "name": "Novo fornecedor",
+          "position": {
+            "index": 0,
+            "of": 2
+          }
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "cadastros-bom-fornecedores.e2e.ts::cadastros-bom-fornecedores",
+      "targetId": "web",
+      "instructionDigest": "07250e8499c6d2ec0840ba009f2773c0d589fed76e510aeafb3557d0996d7ff8",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed \"Novo fornecedor\"; the \"Novo fornecedor\" dialog opened with Razão social, CNPJ and Contato fields plus Cancelar and Salvar. No values filled.",
+    "startPath": "/cadastros/fornecedores",
+    "endPath": "/cadastros/fornecedores",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Novo fornecedor"
+      },
+      {
+        "text": "Registre um novo parceiro de fornecimento de insumos."
+      },
+      {
+        "text": "*"
+      },
+      {
+        "role": "textbox",
+        "name": "Razão social *"
+      },
+      {
+        "role": "textbox",
+        "name": "CNPJ *",
+        "placeholder": "00.000.000/0000-00"
+      },
+      {
+        "role": "textbox",
+        "name": "Contato *",
+        "placeholder": "E-mail ou telefone"
+      },
+      {
+        "role": "button",
+        "name": "Cancelar"
+      },
+      {
+        "role": "button",
+        "name": "Salvar"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "U"
+      },
+      {
+        "text": "UNIPHAR MRP"
+      },
+      {
+        "text": "Gestão industrial"
+      },
+      {
+        "text": "Dashboard"
+      },
+      {
+        "text": "Vendas"
+      },
+      {
+        "text": "Planejamento (PMP)"
+      },
+      {
+        "text": "Produção"
+      },
+      {
+        "text": "Cadastros"
+      }
+    ],
+    "endWaitMs": 10679,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

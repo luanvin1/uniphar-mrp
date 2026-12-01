@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-11-30T13:47:41.067Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Novo calendário\" (1 of 2)",
+        "target": {
+          "role": "button",
+          "name": "Novo calendário",
+          "position": {
+            "index": 0,
+            "of": 2
+          }
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "cadastros-linhas-calendarios.e2e.ts::cadastros-linhas-calendarios",
+      "targetId": "web",
+      "instructionDigest": "455f4b49987ab86012573ba24ce89308bebc12a66fbc78fe091ef0505659b23c",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed \"Novo calendário\" on the Calendários page; the \"Novo calendário\" dialog opened with Nome, Dias úteis (5) and Horas por dia (8) fields plus Cancelar and Salvar buttons.",
+    "startPath": "/cadastros/calendarios",
+    "endPath": "/cadastros/calendarios",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Novo calendário"
+      },
+      {
+        "text": "Defina a jornada de trabalho usada no planejamento."
+      },
+      {
+        "text": "*"
+      },
+      {
+        "role": "textbox",
+        "name": "Nome *",
+        "placeholder": "Ex.: Jornada administrativa"
+      },
+      {
+        "text": "Dias úteis"
+      },
+      {
+        "role": "spinbutton",
+        "name": "Dias úteis",
+        "value": "5"
+      },
+      {
+        "text": "Horas por dia"
+      },
+      {
+        "role": "spinbutton",
+        "name": "Horas por dia",
+        "value": "8"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "U"
+      },
+      {
+        "text": "UNIPHAR MRP"
+      },
+      {
+        "text": "Gestão industrial"
+      },
+      {
+        "text": "Dashboard"
+      },
+      {
+        "text": "Vendas"
+      },
+      {
+        "text": "Planejamento (PMP)"
+      },
+      {
+        "text": "Produção"
+      },
+      {
+        "text": "Cadastros"
+      }
+    ],
+    "endWaitMs": 10797,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

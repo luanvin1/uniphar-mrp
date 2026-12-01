@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "cadastros-bom-fornecedores",
+    "kind": "interactive",
+    "goal": "Montar a estrutura BOM de um produto e cadastrar um fornecedor",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "acceptanceCriteriaIndexes": [
+      2,
+      3
+    ],
+    "steps": [
+      "Sign in",
+      "Open the Cadastros menu and press Estruturas BOM",
+      "Press Nova estrutura",
+      "Create a BOM for the product PA-100 with the insumo MP-200 and quantity 3 and press Salvar estrutura",
+      "Open the Cadastros menu and press Fornecedores",
+      "Press Novo fornecedor",
+      "Create a supplier with razão social Insumos Vale Ltda, CNPJ 12.345.678/0001-90, contato compras@vale.com.br and press Salvar",
+      "Reload the page",
+      "Open the Cadastros menu and press Fornecedores"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "UNIPHAR MRP"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Estruturas BOM"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Produto"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "PA-100"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Fornecedores"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "Razão social"
+      },
+      {
+        "afterStep": 6,
+        "expectText": "Insumos Vale Ltda"
+      },
+      {
+        "afterStep": 6,
+        "expectText": "12.345.678/0001-90"
+      },
+      {
+        "afterStep": 7,
+        "expectText": "UNIPHAR MRP"
+      },
+      {
+        "afterStep": 8,
+        "expectText": "Insumos Vale Ltda"
+      }
+    ]
+  }
+}

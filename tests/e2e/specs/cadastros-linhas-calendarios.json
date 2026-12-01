@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "cadastros-linhas-calendarios",
+    "kind": "interactive",
+    "goal": "Cadastrar uma linha de produção e um calendário de trabalho e confirmar que aparecem nas listas",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "acceptanceCriteriaIndexes": [
+      4
+    ],
+    "steps": [
+      "Sign in",
+      "Open the Cadastros menu and press Linhas de produção",
+      "Press Nova linha",
+      "Create a line with código LP-01 and descrição Linha de encapsulamento and press Salvar",
+      "Open the Cadastros menu and press Calendários",
+      "Press Novo calendário",
+      "Create a calendar named Calendário padrão with 5 dias úteis and 8 horas por dia and press Salvar",
+      "Reload the page",
+      "Open the Cadastros menu and press Calendários"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "UNIPHAR MRP"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Linhas de produção"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Descrição"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "LP-01"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Linha de encapsulamento"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Calendários"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "Dias úteis"
+      },
+      {
+        "afterStep": 6,
+        "expectText": "Calendário padrão"
+      },
+      {
+        "afterStep": 7,
+        "expectText": "UNIPHAR MRP"
+      },
+      {
+        "afterStep": 8,
+        "expectText": "Calendário padrão"
+      }
+    ]
+  }
+}

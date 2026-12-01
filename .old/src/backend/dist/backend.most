@@ -1,0 +1,227 @@
+// Version: 4.0.0
+type AccessControlState__204832294 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__325781230<Principal, UserRole__256279894>
+  };
+type AccessRecord__297948868 =
+  {
+    approvedAt : ?Timestamp__301639476;
+    createdAt : Timestamp__301639476;
+    department : Text;
+    displayName : ?Text;
+    principal : Principal;
+    role : AppRole__688856519;
+    status : AccessStatus__1060653093
+  };
+type AccessRecord__976716301 =
+  {
+    approvedAt : ?Timestamp__279418848;
+    createdAt : Timestamp__279418848;
+    department : Text;
+    displayName : ?Text;
+    principal : Principal;
+    role : AppRole__375917161;
+    status : AccessStatus__263010885
+  };
+type AccessState__1012474076 =
+  {
+    var initialized : Bool;
+    var records : Map__325781230<Principal, AccessRecord__976716301>
+  };
+type AccessStatus__1060653093 = {#approved; #pending; #rejected};
+type AccessStatus__263010885 = {#approved; #pending; #rejected};
+type AppRole__375917161 = {#admin; #user};
+type AppRole__688856519 = {#admin; #user};
+type BomComponente__169859472 = {insumoId : Id__1009306307; quantidade : Nat};
+type BomComponente__91113715 = {insumoId : Id__552029628; quantidade : Nat};
+type CadastrosCollections__943940459 =
+  {
+    boms : Map__325781230<Id__1009306307, EstruturaBom__367011551>;
+    calendarios : Map__325781230<Id__1009306307, Calendario__318150873>;
+    counters : CadastrosState__351779595;
+    fornecedores : Map__325781230<Id__1009306307, Fornecedor__844509926>;
+    insumos : Map__325781230<Id__1009306307, Insumo__364793527>;
+    linhas : Map__325781230<Id__1009306307, LinhaProducao__7357254>;
+    produtos : Map__325781230<Id__1009306307, Produto__918643187>
+  };
+type CadastrosState__351779595 =
+  {
+    var nextBomId : Nat;
+    var nextCalendarioId : Nat;
+    var nextFornecedorId : Nat;
+    var nextInsumoId : Nat;
+    var nextLinhaId : Nat;
+    var nextProdutoId : Nat
+  };
+type CadastrosState__548023991 =
+  {
+    var nextBomId : Nat;
+    var nextCalendarioId : Nat;
+    var nextFornecedorId : Nat;
+    var nextInsumoId : Nat;
+    var nextLinhaId : Nat;
+    var nextProdutoId : Nat
+  };
+type Calendario__252944442 =
+  {
+    createdAt : Timestamp__781932979;
+    diasUteis : Nat;
+    horasPorDia : Nat;
+    id : Id__552029628;
+    nome : Text;
+    updatedAt : Timestamp__781932979
+  };
+type Calendario__318150873 =
+  {
+    createdAt : Timestamp__279418848;
+    diasUteis : Nat;
+    horasPorDia : Nat;
+    id : Id__1009306307;
+    nome : Text;
+    updatedAt : Timestamp__279418848
+  };
+type Data__665548332<K, V> =
+  {var count : Nat__428897543; kvs : [var ?(K, V)]};
+type EstruturaBom__367011551 =
+  {
+    componentes : [BomComponente__169859472];
+    createdAt : Timestamp__279418848;
+    id : Id__1009306307;
+    produtoId : Id__1009306307;
+    updatedAt : Timestamp__279418848
+  };
+type EstruturaBom__563941680 =
+  {
+    componentes : [BomComponente__91113715];
+    createdAt : Timestamp__781932979;
+    id : Id__552029628;
+    produtoId : Id__552029628;
+    updatedAt : Timestamp__781932979
+  };
+type Fornecedor__158673693 =
+  {
+    cnpj : Text;
+    contato : Text;
+    createdAt : Timestamp__781932979;
+    id : Id__552029628;
+    razaoSocial : Text;
+    updatedAt : Timestamp__781932979
+  };
+type Fornecedor__844509926 =
+  {
+    cnpj : Text;
+    contato : Text;
+    createdAt : Timestamp__279418848;
+    id : Id__1009306307;
+    razaoSocial : Text;
+    updatedAt : Timestamp__279418848
+  };
+type Id__1009306307 = Nat;
+type Id__389469852 = Nat;
+type Id__552029628 = Id__389469852;
+type Insumo__364793527 =
+  {
+    codigo : Text;
+    createdAt : Timestamp__279418848;
+    descricao : Text;
+    estoqueMinimo : Nat;
+    id : Id__1009306307;
+    unidade : Text;
+    updatedAt : Timestamp__279418848
+  };
+type Insumo__694859432 =
+  {
+    codigo : Text;
+    createdAt : Timestamp__781932979;
+    descricao : Text;
+    estoqueMinimo : Nat;
+    id : Id__552029628;
+    unidade : Text;
+    updatedAt : Timestamp__781932979
+  };
+type Internal__617616743<K, V> =
+  {children : [var ?Node__400757006<K, V>]; data : Data__665548332<K, V>};
+type Leaf__911158411<K, V> = {data : Data__665548332<K, V>};
+type LinhaProducao__294163503 =
+  {
+    codigo : Text;
+    createdAt : Timestamp__781932979;
+    descricao : Text;
+    id : Id__552029628;
+    updatedAt : Timestamp__781932979
+  };
+type LinhaProducao__7357254 =
+  {
+    codigo : Text;
+    createdAt : Timestamp__279418848;
+    descricao : Text;
+    id : Id__1009306307;
+    updatedAt : Timestamp__279418848
+  };
+type Map__30440623<K, V> =
+  {var root : Node__400757006<K, V>; var size : Nat__428897543};
+type Map__325781230<K, V> = Map__51224778<K, V>;
+type Map__51224778<K, V> = Map__30440623<K, V>;
+type Nat__428897543 = Nat__920180692;
+type Nat__920180692 = Nat;
+type NewActor__563741893 =
+  {
+    accessControlState : AccessControlState__204832294;
+    accessState : AccessState__1012474076;
+    cadastros : CadastrosCollections__943940459
+  };
+type Node__400757006<K, V> =
+  {#internal : Internal__617616743<K, V>; #leaf : Leaf__911158411<K, V>};
+type OldActor__325662370 = {};
+type ProdutoStatus__417565265 = {#ativo; #inativo};
+type ProdutoStatus__577665588 = {#ativo; #inativo};
+type Produto__398541358 =
+  {
+    codigo : Text;
+    createdAt : Timestamp__781932979;
+    descricao : Text;
+    id : Id__552029628;
+    status : ProdutoStatus__417565265;
+    unidade : Text;
+    updatedAt : Timestamp__781932979
+  };
+type Produto__918643187 =
+  {
+    codigo : Text;
+    createdAt : Timestamp__279418848;
+    descricao : Text;
+    id : Id__1009306307;
+    status : ProdutoStatus__577665588;
+    unidade : Text;
+    updatedAt : Timestamp__279418848
+  };
+type Timestamp__279418848 = Int;
+type Timestamp__301639476 = Int;
+type Timestamp__781932979 = Timestamp__301639476;
+type UserRole__256279894 = {#admin; #guest; #user};
+{
+  "00000001_000000" : (_old : OldActor__325662370) -> NewActor__563741893
+}
+actor  {
+  stable accessControlState :
+    {
+      var adminAssigned : Bool;
+      userRoles : Map__325781230<Principal, UserRole__256279894>
+    };
+  stable accessState :
+    {
+      var initialized : Bool;
+      var records : Map__325781230<Principal, AccessRecord__297948868>
+    };
+  stable cadastros :
+    {
+      boms : Map__325781230<Id__552029628, EstruturaBom__563941680>;
+      calendarios : Map__325781230<Id__552029628, Calendario__252944442>;
+      counters : CadastrosState__548023991;
+      fornecedores : Map__325781230<Id__552029628, Fornecedor__158673693>;
+      insumos : Map__325781230<Id__552029628, Insumo__694859432>;
+      linhas : Map__325781230<Id__552029628, LinhaProducao__294163503>;
+      produtos : Map__325781230<Id__552029628, Produto__398541358>
+    }
+};
